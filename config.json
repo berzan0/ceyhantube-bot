@@ -6,7 +6,9 @@
   "sources": [
     {"name": "Ceyhan Belediyesi", "type": "wordpress", "url": "https://ceyhan.bel.tr/cb"},
     {"name": "Adana Büyükşehir", "type": "adana_bel"},
-    {"name": "İzinli haber sitesi", "type": "rss", "url": "https://ORNEK-SITE/rss", "enabled": false},
+    {"name": "Toros Gazetesi", "type": "rss", "url": "https://adanatorosgazetesi.net/feed/", "keywords": ["ceyhan", "adana"]},
+    {"name": "5 Ocak Gazetesi", "type": "rss", "url": "https://www.5ocakgazetesi.com/feed/", "keywords": ["ceyhan", "adana"]},
+    {"name": "İlkhaber", "type": "rss", "url": "https://www.ilkhaber-gazetesi.com/rss", "keywords": ["ceyhan", "adana"]},
     {"name": "Instagram hesapları", "type": "instagram", "enabled": false}
   ],
   "active_hours_turkey": [8, 23],

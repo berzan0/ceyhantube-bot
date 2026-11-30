@@ -125,11 +125,15 @@ def fetch_candidates(cfg, state, now):
             print(f"[atlandı] {source['name']}: {type(e).__name__}: {e}")
             continue
         max_age = timedelta(hours=source.get("max_age_hours", cfg["max_age_hours"]))
+        # keywords: genel haber sitelerinde bölge dışı haberi modele göndermeden eler.
+        words = source.get("keywords")
         fresh = [c for c in items if c["url"] and c["caption"] and c["id"] not in seen
-                 and now - c["when"] <= max_age]
+                 and now - c["when"] <= max_age
+                 and (not words or any(w in c["caption"].casefold() for w in words))]
         print(f"[kaynak] {source['name']}: {len(fresh)} yeni haber")
         found += fresh
-    return sorted(found, key=lambda c: c["when"], reverse=True)
+    # Ceyhan haberleri önce, sonra en yeniler.
+    return sorted(found, key=lambda c: ("ceyhan" in c["caption"].casefold(), c["when"]), reverse=True)
 
 
 def rewrite(cfg, caption, photo, recent):

@@ -58,7 +58,10 @@ git push -u origin main
 
 ## Haber kaynakları (`config.json` > `sources`)
 - Ceyhan Belediyesi ve Adana Büyükşehir açık.
-- İzin aldığın haber sitesini eklemek için `rss` satırındaki adresi değiştir ve `"enabled": false` kısmını sil.
+- Toros Gazetesi, 5 Ocak Gazetesi ve İlkhaber açık. Yayına geçmeden önce her birinden yazılı izin al;
+  izin vermeyen siteyi `"enabled": false` ekleyerek kapat.
+- Yeni site eklemek için bir `rss` satırını kopyala. `keywords` bölge dışı haberleri eler.
+- Ceyhan geçen haberlere öncelik verilir.
 - Instagram kapalı. Meta `instagram_manage_insights` iznini verirse `"enabled": false` kısmını sil.
 - Taslak denemesi için yalnızca `GEMINI_API_KEY` yeterli. Yayın için `IG_TOKEN` ve `IG_USER_ID` de gerekir.
 
