@@ -2,7 +2,13 @@
   "handle": "@ceyhantube",
   "sources_file": "takip edilecek instagram hesapları.txt",
   "daily_limit": 5,
-  "max_age_hours": 24,
+  "max_age_hours": 72,
+  "sources": [
+    {"name": "Ceyhan Belediyesi", "type": "wordpress", "url": "https://ceyhan.bel.tr/cb"},
+    {"name": "Adana Büyükşehir", "type": "adana_bel"},
+    {"name": "İzinli haber sitesi", "type": "rss", "url": "https://ORNEK-SITE/rss", "enabled": false},
+    {"name": "Instagram hesapları", "type": "instagram", "enabled": false}
+  ],
   "active_hours_turkey": [8, 23],
   "model": "gemini-flash-lite-latest",
   "graph_version": "v23.0",

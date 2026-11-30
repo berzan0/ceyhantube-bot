@@ -56,12 +56,18 @@ git push -u origin main
 3. Beğendiysen: Settings > Secrets and variables > Actions > **Variables** > `PUBLISH` = `1`.
 4. Durdurmak için `PUBLISH` değişkenini sil.
 
+## Haber kaynakları (`config.json` > `sources`)
+- Ceyhan Belediyesi ve Adana Büyükşehir açık.
+- İzin aldığın haber sitesini eklemek için `rss` satırındaki adresi değiştir ve `"enabled": false` kısmını sil.
+- Instagram kapalı. Meta `instagram_manage_insights` iznini verirse `"enabled": false` kısmını sil.
+- Taslak denemesi için yalnızca `GEMINI_API_KEY` yeterli. Yayın için `IG_TOKEN` ve `IG_USER_ID` de gerekir.
+
 ## Ayarlar (`config.json`)
 Kullanıcı adı (`handle`), günlük sınır, saat aralığı, hashtagler, iletişim satırı.
 Paylaşım saatleri: `.github/workflows/paylas.yml`.
 
 ## Bilinmesi gerekenler
-- Kaynak hesap **profesyonel** değilse API onu okuyamaz; kayıtta `[atlandı]` görünür.
+- Okunamayan kaynak kayıtta `[atlandı]` görünür.
 - Video ve hikâye kullanılmaz. Üzerinde başka sayfanın logosu veya yazısı olan fotoğraflar elenir,
   bu yüzden bazı günler 5'ten az paylaşım olabilir.
 - Model hata yapabilir. Özellikle asayiş haberlerini ara sıra kontrol et.
