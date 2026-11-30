@@ -190,6 +190,17 @@ def publish(cfg, image_path, caption):
     raise RuntimeError("Instagram görseli işleyemedi")
 
 
+def check_instagram(cfg):
+    """Anahtarları yalnızca okuyarak dener; hiçbir şey paylaşmaz."""
+    if not (os.environ.get("IG_TOKEN") and os.environ.get("IG_USER_ID")):
+        return print("[instagram] anahtar yok")
+    try:
+        account = graph(cfg, "GET", os.environ["IG_USER_ID"], fields="username")
+        print(f"[instagram] bağlantı tamam: @{account.get('username')}")
+    except (RuntimeError, requests.RequestException, ValueError) as e:
+        print(f"::warning::Instagram anahtarı çalışmıyor: {e}")
+
+
 def run(cfg, now):
     live = os.environ.get("PUBLISH") == "1"
     state = load_state()
@@ -249,4 +260,5 @@ if __name__ == "__main__":
     missing = [k for k in needed if not os.environ.get(k)]
     if missing:
         sys.exit(f"Eksik ayar: {', '.join(missing)} (KURULUM.md dosyasına bak)")
+    check_instagram(config)
     run(config, datetime.now(timezone.utc))
