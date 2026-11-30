@@ -1,7 +1,9 @@
 {
   "handle": "@ceyhantube",
   "sources_file": "takip edilecek instagram hesapları.txt",
-  "daily_limit": 5,
+  "daily_limit": 10,
+  "max_photos": 5,
+  "source_link": true,
   "max_age_hours": 72,
   "sources": [
     {"name": "Ceyhan Belediyesi", "type": "wordpress", "url": "https://ceyhan.bel.tr/cb"},

@@ -128,7 +128,19 @@ def render(photo, headline, category, out_path, date_text="", handle="@ceyhantub
     if date_text:
         draw.text((W - MARGIN, mid), date_text, font=small, fill=(190, 201, 222), anchor="rm")
 
-    # Sağ üstte beyaz logo rozeti.
+    badge(canvas, draw)
+    return save(canvas, out_path)
+
+
+def render_photo(photo, out_path):
+    """Çoklu gönderinin sonraki sayfaları: yalnızca fotoğraf ve logo rozeti."""
+    canvas = photo_layer(photo, H)
+    badge(canvas, ImageDraw.Draw(canvas))
+    return save(canvas, out_path)
+
+
+def badge(canvas, draw):
+    """Sağ üstte beyaz logo rozeti."""
     name_font = font(30, "ExtraBold")
     name = "CEYHAN TUBE"
     icon = logo_icon(NAVY, 54)
@@ -138,6 +150,8 @@ def render(photo, headline, category, out_path, date_text="", handle="@ceyhantub
     canvas.paste(icon, (x0 + 16, 77 - icon.height // 2), icon)
     draw.text((x0 + 16 + icon.width + 14, 77), name, font=name_font, fill=NAVY, anchor="lm")
 
+
+def save(canvas, out_path):
     out_path = Path(out_path)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     canvas.save(out_path, "JPEG", quality=92)
