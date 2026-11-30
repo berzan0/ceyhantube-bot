@@ -165,17 +165,29 @@ def git(*args):
     subprocess.run(["git", "-C", str(ROOT), *args], check=True)
 
 
+def push(tries=4):
+    # GitHub bazen push'u geçici olarak reddeder: güncelleyip yeniden dene.
+    for attempt in range(1, tries + 1):
+        if not subprocess.run(["git", "-C", str(ROOT), "push"]).returncode:
+            return
+        if attempt == tries:
+            raise RuntimeError("git push başarısız (ayrıntı kaydın üst satırlarında)")
+        time.sleep(attempt * 5)
+        git("pull", "--rebase", "--autostash")
+
+
 def commit(message, *paths):
     git("add", *paths)
     if subprocess.run(["git", "-C", str(ROOT), "diff", "--cached", "--quiet"]).returncode:
         git("commit", "-m", message)
-        git("push")
+        push()
 
 
 def publish(cfg, image_path, caption):
     # Instagram görseli herkese açık bir adresten indirir: önce depoya yükle.
     rel = image_path.relative_to(ROOT).as_posix()
-    commit("gorsel", rel)
+    # Kayıt (state.json) da aynı yüklemede gider: paylaşımdan önce saklanmış olur.
+    commit("gorsel", rel, "state.json")
     repo, ref = os.environ["GITHUB_REPOSITORY"], os.environ["GITHUB_REF_NAME"]
     url = f"https://raw.githubusercontent.com/{repo}/{ref}/{rel}"
     uid = os.environ["IG_USER_ID"]
@@ -244,7 +256,6 @@ def run(cfg, now):
         # Çift paylaşımı önlemek için kayıt, paylaşımdan ÖNCE yazılır.
         state["posted"].append({"date": local.strftime("%Y-%m-%d"), "headline": news["headline"]})
         save_state(state)
-        commit("durum", "state.json")
         print(f"Paylaşıldı: {publish(cfg, image, caption)}")
         return
     print("Paylaşılacak yeni haber yok.")
