@@ -1,0 +1,11 @@
+{
+  "handle": "@ceyhantube",
+  "sources_file": "takip edilecek instagram hesapları.txt",
+  "daily_limit": 5,
+  "max_age_hours": 24,
+  "active_hours_turkey": [8, 23],
+  "model": "gemini-flash-lite-latest",
+  "graph_version": "v23.0",
+  "hashtags": ["#ceyhan", "#adana", "#ceyhanhaber", "#adanahaber", "#ceyhantube", "#sondakika"],
+  "footer": "📩 Haber, reklam ve iletişim için DM"
+}
