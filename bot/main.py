@@ -32,7 +32,7 @@ PROMPT = """Sen Ceyhan (Adana) bölgesi için çalışan bir haber editörüsün
 Aşağıdaki haber metnini ve fotoğraflarını incele. İlk fotoğraf kapaktır.
 
 publish=false yap, eğer:
-- haber değilse (reklam, kişisel paylaşım, kutlama, anket, takip çağrısı),
+- haber değilse (yayın organının kendi tanıtımı, reklam, kişisel paylaşım, kutlama, anket, takip çağrısı),
 - Ceyhan veya Adana bölgesiyle ilgili değilse,
 - kapak fotoğrafının üzerinde başka bir sayfanın logosu, filigranı veya büyük yazılı tasarımı varsa,
 - intihar, cinsel suç, çocuk mağdur/şüpheli, kan veya ceset görüntüsü içeriyorsa,
@@ -46,7 +46,7 @@ publish=true ise:
   ne zaman, kimler, sonucu ne: metinde olan her önemli ayrıntıyı ver. Etkinlik, kesinti, ilan gibi
   listeleri tarih, yer ve saatiyle satır satır yaz. Metin kısaysa uzatmak için tekrar etme.
   Yalnızca metindeki bilgileri kullan, hiçbir şey uydurma.
-  Şüpheli veya kaza mağduru adlarını yazma. Kaynak hesap adı, @etiket ve hashtag yazma.
+  Şüpheli veya kaza mağduru adlarını yazma. Kaynak hesap, gazete, site veya ajans adını, web adresini, @etiket ve hashtag yazma.
 - category: ASAYİŞ, BELEDİYE, GÜNDEM, SPOR, EKONOMİ, EĞİTİM, SAĞLIK, YAŞAM veya DUYURU.
 
 - extra: kapaktan sonraki fotoğraflardan gönderiye eklenecek olanların numaraları (ilk ek fotoğraf 1).

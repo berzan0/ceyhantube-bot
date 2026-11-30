@@ -69,7 +69,7 @@ git push -u origin main
 Kullanıcı adı (`handle`), günlük sınır, saat aralığı, hashtagler, iletişim satırı.
 Paylaşım saatleri: `.github/workflows/paylas.yml`.
 
-- Günlük sınır 10. Açıklamaya haber linki eklenir (`source_link`), Instagram'da link tıklanmaz.
+- Günlük sınır 10. Açıklamada kaynak ve link yoktur (`source_link`: `true` yapılırsa haber linki eklenir).
 - Haberde uygun ek fotoğraf varsa gönderi kaydırmalı olur (`max_photos`, en fazla 10).
 
 ## Bilinmesi gerekenler
