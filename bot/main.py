@@ -255,12 +255,15 @@ def publish(cfg, images, caption):
 def check_instagram(cfg):
     """Anahtarları yalnızca okuyarak dener; hiçbir şey paylaşmaz."""
     if not (os.environ.get("IG_TOKEN") and os.environ.get("IG_USER_ID")):
-        return print("[instagram] anahtar yok")
+        print("[instagram] anahtar yok")
+        return False
     try:
         account = graph(cfg, "GET", os.environ["IG_USER_ID"], fields="username")
         print(f"[instagram] bağlantı tamam: @{account.get('username')}")
+        return True
     except (RuntimeError, requests.RequestException, ValueError) as e:
         print(f"::warning::Instagram anahtarı çalışmıyor: {e}")
+        return False
 
 
 def run(cfg, now):
@@ -330,5 +333,7 @@ if __name__ == "__main__":
     missing = [k for k in needed if not os.environ.get(k)]
     if missing:
         sys.exit(f"Eksik ayar: {', '.join(missing)} (KURULUM.md dosyasına bak)")
-    check_instagram(config)
+    # Anahtar bozukken yayın denenmez: haber "paylaşıldı" diye kayda geçip kaybolmasın.
+    if not check_instagram(config) and os.environ.get("PUBLISH") == "1":
+        sys.exit("Instagram anahtarı çalışmıyor: IG_TOKEN yenilenmeli (KURULUM.md 2. adım)")
     run(config, datetime.now(timezone.utc))
