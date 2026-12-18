@@ -166,13 +166,10 @@
   "https://adanatorosgazetesi.net/adanada-sanayiye-ulasim-yatirimi-suruyor",
   "https://www.ilkhaber-gazetesi.com/adana/ceyhan-osb-kavsagi-nda-calismalar-suruyor-476194",
   "https://www.ilkhaber-gazetesi.com/polis-asayis/kontrolden-cikan-otomobil-dere-yatagina-dustu-3-kisi-yaralandi-476199",
-  "https://www.5ocakgazetesi.com/adanaya-park-dedeman-geliyor"
+  "https://www.5ocakgazetesi.com/adanaya-park-dedeman-geliyor",
+  "https://adanatorosgazetesi.net/ceyhanda-sicak-asfalt-calismalari-hiz-kesmeden-suruyor"
  ],
  "posted": [
-  {
-   "date": "2026-12-04",
-   "headline": "Adana Hızlı Tren Hattı Ceyhan'da Duracak Mı?"
-  },
   {
    "date": "2026-12-04",
    "headline": "ATÜ'de Dumansız Kampüs İçin Çalışmalar Sürüyor"
@@ -568,6 +565,10 @@
   {
    "date": "2026-12-18",
    "headline": "Adana'ya İkinci Otel Yatırımı: Park Dedeman Plus İçin İmzalar Atıldı"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Ceyhan'da sıcak asfalt çalışmaları aralıksız sürüyor"
   }
  ]
 }
