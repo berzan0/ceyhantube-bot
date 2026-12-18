@@ -168,13 +168,11 @@
   "https://www.ilkhaber-gazetesi.com/polis-asayis/kontrolden-cikan-otomobil-dere-yatagina-dustu-3-kisi-yaralandi-476199",
   "https://www.5ocakgazetesi.com/adanaya-park-dedeman-geliyor",
   "https://adanatorosgazetesi.net/ceyhanda-sicak-asfalt-calismalari-hiz-kesmeden-suruyor",
-  "https://www.5ocakgazetesi.com/ceyhanda-secim-oncesi-ak-parti-harekete-cekti"
+  "https://www.5ocakgazetesi.com/ceyhanda-secim-oncesi-ak-parti-harekete-cekti",
+  "https://www.5ocakgazetesi.com/adana-demirsporun-yildizina-kocaelispor-talip-oldu",
+  "https://www.5ocakgazetesi.com/adana-otoyolunda-tir-yangini-itfaiye-ekipleri-alevleri-sondurdu"
  ],
  "posted": [
-  {
-   "date": "2026-12-04",
-   "headline": "\"2 Aile Arasında\" filmi Adana galasında sinemaseverlerle buluşuyor"
-  },
   {
    "date": "2026-12-04",
    "headline": "Adana Demirspor için destek konseri düzenleniyor"
@@ -570,6 +568,10 @@
   {
    "date": "2026-12-18",
    "headline": "AK Parti'de Ceyhan Kulisleri: Ekrem Görçeker Adana'da Toplantı Yaptı"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Adana Otoyolu'nda Seyir Halindeki Tır Yandı"
   }
  ]
 }
