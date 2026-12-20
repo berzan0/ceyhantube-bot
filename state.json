@@ -196,13 +196,10 @@
   "https://www.ilkhaber-gazetesi.com/polis-asayis/adana-da-yasa-disi-bahis-operasyonu-38-kisi-tutuklandi-476339",
   "https://www.ilkhaber-gazetesi.com/polis-asayis/adana-da-yasa-disi-bahis-operasyonu-7-4-milyar-tl-lik-supheli-islem-476342",
   "https://adanatorosgazetesi.net/ceyhanda-aracta-sikisan-yarali-hastaneye-kaldirildi",
-  "https://adanatorosgazetesi.net/ceyhan-yildirim-demirsporda-u-12-sezonu-tamamlandi"
+  "https://adanatorosgazetesi.net/ceyhan-yildirim-demirsporda-u-12-sezonu-tamamlandi",
+  "https://adanatorosgazetesi.net/ceyhanda-suruculer-dikkat-bir-haftalik-yol-kisitlamasi"
  ],
  "posted": [
-  {
-   "date": "2026-12-06",
-   "headline": "Adana'da Toplu Taşımada İndirim Teklifi Gündemde"
-  },
   {
    "date": "2026-12-06",
    "headline": "Tufanbeyli'de Üreticiler Ürünlerini Aracısız Satıyor"
@@ -598,6 +595,10 @@
   {
    "date": "2026-12-20",
    "headline": "Ceyhan Yıldırım Demirspor U-12 Sezonunu Tamamladı"
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "Ceyhan'da Bir Haftalık Yol Kısıtlaması"
   }
  ]
 }
