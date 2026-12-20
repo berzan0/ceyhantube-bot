@@ -194,13 +194,11 @@
   "https://www.ilkhaber-gazetesi.com/spor/ceyhan-da-sporun-gelecegi-masaya-yatirildi-476316",
   "https://www.5ocakgazetesi.com/ceyhanda-trafik-kazasi-aracta-sikisan-yaraliyi-cankur-ekipleri-kurtardi",
   "https://www.ilkhaber-gazetesi.com/polis-asayis/adana-da-yasa-disi-bahis-operasyonu-38-kisi-tutuklandi-476339",
-  "https://www.ilkhaber-gazetesi.com/polis-asayis/adana-da-yasa-disi-bahis-operasyonu-7-4-milyar-tl-lik-supheli-islem-476342"
+  "https://www.ilkhaber-gazetesi.com/polis-asayis/adana-da-yasa-disi-bahis-operasyonu-7-4-milyar-tl-lik-supheli-islem-476342",
+  "https://adanatorosgazetesi.net/ceyhanda-aracta-sikisan-yarali-hastaneye-kaldirildi",
+  "https://adanatorosgazetesi.net/ceyhan-yildirim-demirsporda-u-12-sezonu-tamamlandi"
  ],
  "posted": [
-  {
-   "date": "2026-12-06",
-   "headline": "AK Parti Adana İl Danışma Meclisi Toplantısı Gerçekleştirildi"
-  },
   {
    "date": "2026-12-06",
    "headline": "Adana'da Toplu Taşımada İndirim Teklifi Gündemde"
@@ -596,6 +594,10 @@
   {
    "date": "2026-12-20",
    "headline": "Adana'da Yasa Dışı Bahis Operasyonu: 38 Tutuklama"
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "Ceyhan Yıldırım Demirspor U-12 Sezonunu Tamamladı"
   }
  ]
 }
