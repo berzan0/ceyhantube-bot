@@ -211,13 +211,11 @@
   "https://adanatorosgazetesi.net/adanada-21-aralik-pazartesi-elektrik-kesintisi-hangi-ilceler-etkilenecek",
   "https://www.5ocakgazetesi.com/ceyhanda-suruculere-uyari-o-yol-yarin-kapaniyor-iste-alternatif-guzergahlar",
   "https://www.ilkhaber-gazetesi.com/siyaset/ceyhan-da-cumhur-ittifaki-nin-belediye-baskan-adayi-ozkan-koc-oldu-476430",
-  "https://www.5ocakgazetesi.com/chp-yarinki-baskanlik-seciminde-aday-cikarmayacak"
+  "https://www.5ocakgazetesi.com/chp-yarinki-baskanlik-seciminde-aday-cikarmayacak",
+  "https://www.5ocakgazetesi.com/cumhur-ittifakinin-ceyhan-adayi-resmen-aciklandi",
+  "https://www.adana.bel.tr/tr/haber/adana-buyuksehir-belediyesi--sosyal-belediyecilikte-turkiye-ye-ornek-oluyor"
  ],
  "posted": [
-  {
-   "date": "2026-12-07",
-   "headline": "Adana Yıldızlar Satranç İl Birinciliği Sona Erdi"
-  },
   {
    "date": "2026-12-07",
    "headline": "Adana Gençlik ve Spor İl Müdürü'nden Adana 01 FK'ya Ziyaret"
@@ -613,6 +611,10 @@
   {
    "date": "2026-12-21",
    "headline": "CHP Ceyhan'da yarınki başkanlık seçimi için aday çıkarmayacak"
+  },
+  {
+   "date": "2026-12-21",
+   "headline": "Adana'da Kırsal Mahallelere Tarımsal Destek ve Ekipman Dağıtımı"
   }
  ]
 }
