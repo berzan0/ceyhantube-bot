@@ -210,13 +210,10 @@
   "https://www.ilkhaber-gazetesi.com/spor/ceyhan-yildirim-demirspor-u-12-takimi-sezonu-tamamladi-476391",
   "https://adanatorosgazetesi.net/adanada-21-aralik-pazartesi-elektrik-kesintisi-hangi-ilceler-etkilenecek",
   "https://www.5ocakgazetesi.com/ceyhanda-suruculere-uyari-o-yol-yarin-kapaniyor-iste-alternatif-guzergahlar",
-  "https://www.ilkhaber-gazetesi.com/siyaset/ceyhan-da-cumhur-ittifaki-nin-belediye-baskan-adayi-ozkan-koc-oldu-476430"
+  "https://www.ilkhaber-gazetesi.com/siyaset/ceyhan-da-cumhur-ittifaki-nin-belediye-baskan-adayi-ozkan-koc-oldu-476430",
+  "https://www.5ocakgazetesi.com/chp-yarinki-baskanlik-seciminde-aday-cikarmayacak"
  ],
  "posted": [
-  {
-   "date": "2026-12-07",
-   "headline": "Ceyhan'da Semt Sahalarının Yapımına Başlandı"
-  },
   {
    "date": "2026-12-07",
    "headline": "Adana Yıldızlar Satranç İl Birinciliği Sona Erdi"
@@ -612,6 +609,10 @@
   {
    "date": "2026-12-21",
    "headline": "Ceyhan'da Cumhur İttifakı'nın Belediye Başkan Adayı Özkan Koç Oldu"
+  },
+  {
+   "date": "2026-12-21",
+   "headline": "CHP Ceyhan'da yarınki başkanlık seçimi için aday çıkarmayacak"
   }
  ]
 }
