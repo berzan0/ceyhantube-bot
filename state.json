@@ -231,13 +231,10 @@
   "https://www.5ocakgazetesi.com/ceyhanda-secim-sonrasi-ilk-aciklamalar",
   "https://www.5ocakgazetesi.com/ceyhanda-baskanlik-secimini-sevil-aydar-kazandi",
   "https://www.5ocakgazetesi.com/ceyhanda-baskanlik-seciminde-ikinci-tur-sona-erdi",
-  "https://www.adana.bel.tr/tr/haber/adana-buyuksehir-belediyesi-nin-duzenledigi-21-aralik-en-uzun-gece-kosusu-yapildi"
+  "https://www.adana.bel.tr/tr/haber/adana-buyuksehir-belediyesi-nin-duzenledigi-21-aralik-en-uzun-gece-kosusu-yapildi",
+  "https://adanatorosgazetesi.net/adanada-ceyhan-yumurtalik-sanayi-bolgesi-icin-2040-yol-haritasi-olusturuldu"
  ],
  "posted": [
-  {
-   "date": "2026-12-10",
-   "headline": "Ceyhan'da Gençlere Yönelik Bağımlılık ve Suçla Mücadele Semineri Düzenlendi"
-  },
   {
    "date": "2026-12-10",
    "headline": "Adana 5. Tespih ve Doğal Taşlar Fuarı 17-20 Aralık'ta Kapılarını Açacak"
@@ -633,6 +630,10 @@
   {
    "date": "2026-12-22",
    "headline": "Adana'da 21 Aralık En Uzun Gece Koşusu Gerçekleştirildi"
+  },
+  {
+   "date": "2026-12-22",
+   "headline": "Ceyhan-Yumurtalık Sanayi Bölgesi İçin 2040 Yol Haritası Hazırlandı"
   }
  ]
 }
