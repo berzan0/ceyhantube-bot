@@ -234,13 +234,11 @@
   "https://www.adana.bel.tr/tr/haber/adana-buyuksehir-belediyesi-nin-duzenledigi-21-aralik-en-uzun-gece-kosusu-yapildi",
   "https://adanatorosgazetesi.net/adanada-ceyhan-yumurtalik-sanayi-bolgesi-icin-2040-yol-haritasi-olusturuldu",
   "https://adanatorosgazetesi.net/adanada-23-aralik-carsamba-elektrik-kesintisi-hangi-ilceler-etkilenecek",
-  "https://www.5ocakgazetesi.com/adanada-hafta-sonu-plani-olanlar-dikkat-2-gun-boyunca-saganak-geliyor"
+  "https://www.5ocakgazetesi.com/adanada-hafta-sonu-plani-olanlar-dikkat-2-gun-boyunca-saganak-geliyor",
+  "https://adanatorosgazetesi.net/adanada-oto-tamirhanesi-alevlere-teslim-oldu",
+  "https://www.5ocakgazetesi.com/adanadan-ankaraya-tapu-harci-talebi-yuzde-4ten-yuzde-2ye-insin"
  ],
  "posted": [
-  {
-   "date": "2026-12-10",
-   "headline": "Adana'da 5 Hizmet Tek Çatı Altında Toplandı"
-  },
   {
    "date": "2026-12-10",
    "headline": "Adana ATÜ'de Lisansüstü Mezuniyet Heyecanı: 400 Öğrenci Uğurlandı"
@@ -636,6 +634,10 @@
   {
    "date": "2026-12-23",
    "headline": "Ceyhan ve Adana İçin 5 Günlük Hava Durumu ve Sağanak Yağış Uyarısı"
+  },
+  {
+   "date": "2026-12-23",
+   "headline": "Adana'dan Tapu Harcı Çağrısı: 2027 Yılında Yüzde 2'ye İnsin"
   }
  ]
 }
