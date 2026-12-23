@@ -232,13 +232,10 @@
   "https://www.5ocakgazetesi.com/ceyhanda-baskanlik-secimini-sevil-aydar-kazandi",
   "https://www.5ocakgazetesi.com/ceyhanda-baskanlik-seciminde-ikinci-tur-sona-erdi",
   "https://www.adana.bel.tr/tr/haber/adana-buyuksehir-belediyesi-nin-duzenledigi-21-aralik-en-uzun-gece-kosusu-yapildi",
-  "https://adanatorosgazetesi.net/adanada-ceyhan-yumurtalik-sanayi-bolgesi-icin-2040-yol-haritasi-olusturuldu"
+  "https://adanatorosgazetesi.net/adanada-ceyhan-yumurtalik-sanayi-bolgesi-icin-2040-yol-haritasi-olusturuldu",
+  "https://adanatorosgazetesi.net/adanada-23-aralik-carsamba-elektrik-kesintisi-hangi-ilceler-etkilenecek"
  ],
  "posted": [
-  {
-   "date": "2026-12-10",
-   "headline": "Adana 5. Tespih ve Doğal Taşlar Fuarı 17-20 Aralık'ta Kapılarını Açacak"
-  },
   {
    "date": "2026-12-10",
    "headline": "AK Parti Adana İl Başkanı Mustafa Özkan’dan Sarıçam Ziyaretleri"
@@ -634,6 +631,10 @@
   {
    "date": "2026-12-22",
    "headline": "Ceyhan-Yumurtalık Sanayi Bölgesi İçin 2040 Yol Haritası Hazırlandı"
+  },
+  {
+   "date": "2026-12-23",
+   "headline": "Adana'da 23 Aralık Elektrik Kesintisi: Ceyhan ve Diğer İlçeler"
   }
  ]
 }
