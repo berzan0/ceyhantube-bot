@@ -264,13 +264,11 @@
   "https://www.5ocakgazetesi.com/ceyhanda-gece-korkutan-yangin",
   "https://www.ilkhaber-gazetesi.com/genel/ulku-ocaklari-ndan-genclere-bagimlilikla-mucadele-egitimi-476820",
   "https://adanatorosgazetesi.net/adanada-lisansli-depoculuk-toplantisi-20-sirketin-kapasitesi-1-milyon-tonu-asti",
-  "https://www.5ocakgazetesi.com/yesilyurttan-kilicdaroglu-daveti-ve-yuregirdeki-3-fire-aciklamasi"
+  "https://www.5ocakgazetesi.com/yesilyurttan-kilicdaroglu-daveti-ve-yuregirdeki-3-fire-aciklamasi",
+  "https://adanatorosgazetesi.net/baza-ile-yatak-arasinda-sikisan-ogretmenin-cenazesi-adanada-defnedildi",
+  "https://adanatorosgazetesi.net/adanada-toplu-igne-yutan-duman-ameliyatla-kurtarildi"
  ],
  "posted": [
-  {
-   "date": "2026-12-14",
-   "headline": "Ceyhan Belediyesi'nden Adatepe Mahallesi'ne Yeni Yaşam Alanı"
-  },
   {
    "date": "2026-12-15",
    "headline": "Ceyhan Belediye Başkanı Kadir Aydar İstifa Etti"
@@ -666,6 +664,10 @@
   {
    "date": "2026-12-25",
    "headline": "Atilla Yeşilyurt Yüreğir'deki Süreçleri ve Kılıçdaroğlu'nun Ziyaretini Değerlendirdi"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "Adana'da Toplu İğne Yutan Kedi Ameliyatla Kurtarıldı"
   }
  ]
 }
